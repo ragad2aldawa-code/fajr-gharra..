@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنا من أهل الفجر | ثانوية الغراء الشرعية للبنات - دمشق</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        olive: {
+                            50: '#f4f6f0',
+                            100: '#e5eadc',
+                            200: '#ccd6bd',
+                            300: '#aab994',
+                            400: '#889c6c',
+                            500: '#6a7f4e',
+                            600: '#53653c',
+                            700: '#414f30',
+                            800: '#364129',
+                            900: '#2d3623',
+                        },
+                        gold: {
+                            50: '#fbf9f2',
+                            100: '#f5efe0',
+                            200: '#eadcb9',
+                            300: '#dec389',
+                            400: '#d1a858',
+                            500: '#c59238',
+                            600: '#aa772b',
+                            700: '#895b25',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8f9f6;
+            background-image: radial-gradient(#ccd6bd 0.75px, transparent 0.75px);
+            background-size: 24px 24px;
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.85; transform: scale(1.02); }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 3s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-olive-900 min-h-screen flex flex-col justify-between selection:bg-olive-200 selection:text-olive-900">
+
+    <!-- الشريط العلوي -->
+    <header class="bg-olive-700 text-white shadow-md border-b-4 border-gold-400">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-olive-800 p-2 rounded-full border border-gold-400/50">
+                    <svg class="w-7 h-7 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M12 2C10.5 4 9 5.5 9 8C9 9.5 10.34 11 12 11C13.66 11 15 9.5 15 8C15 5.5 13.5 4 12 2Z" fill="currentColor" fill-opacity="0.2"/>
+                        <path d="M4 21V14C4 12.5 5 11 7 11H17C19 11 20 12.5 20 14V21"/>
+                        <path d="M2 21H22"/>
+                        <path d="M10 21V16C10 14.8954 10.8954 14 12 14C13.1046 14 14 14.8954 14 16V21"/>
+                        <path d="M6 11V8M18 11V8"/>
+                        <circle cx="6" cy="7" r="1" fill="currentColor"/>
+                        <circle cx="18" cy="7" r="1" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-bold text-base sm:text-lg leading-tight text-gold-200">ثانوية الغراء الشرعية للبنات</h1>
+                    <p class="text-xs text-olive-100">دمشق - الشام | مبادرة التربية الإيمانية</p>
+                </div>
+            </div>
+            <button onclick="toggleAdminModal()" class="text-xs bg-olive-800 hover:bg-olive-900 text-gold-200 border border-gold-400/40 px-3 py-2 rounded-lg transition flex items-center gap-1.5 shadow-sm">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                <span>لوحة المشرفة</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="max-w-xl w-full mx-auto px-4 py-6 flex-grow">
+        
+        <!-- بطاقة الترحيب والآية القرآنية -->
+        <div class="bg-white rounded-2xl shadow-lg border border-olive-200 overflow-hidden mb-6">
+            <div class="bg-gradient-to-b from-olive-600 to-olive-700 text-white p-6 text-center relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10 pointer-events-none flex justify-center items-center">
+                    <svg class="w-64 h-64" viewBox="0 0 100 100" fill="currentColor"><circle cx="50" cy="50" r="40" stroke="white" stroke-width="2" fill="none"/><path d="M50 10 L55 45 L90 50 L55 55 L50 90 L45 55 L10 50 L45 45 Z"/></svg>
+                </div>
+                
+                <span class="inline-block bg-gold-400/20 text-gold-200 border border-gold-300/30 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                    تحدي الأربعين يوماً
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-2 tracking-wide">« أَنَا مِنْ أَهْلِ الفَجْرِ »</h2>
+                <p class="font-serif text-lg sm:text-xl text-gold-200 leading-relaxed mt-2">
+                    ﴿ وَقُرْآنَ الْفَجْرِ ۖ إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا ﴾
+                </p>
+            </div>
+
+            <!-- شريط حالة التحدي والمواقيت في دمشق -->
+            <div class="p-4 bg-olive-50 border-b border-olive-100">
+                <div class="flex flex-wrap justify-between items-center gap-2 text-xs sm:text-sm mb-3 pb-3 border-b border-olive-200/60">
+                    <div class="flex items-center gap-1.5 text-olive-800 font-medium">
+                        <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        <span id="current-date-display">جاري تحميل التاريخ...</span>
+                    </div>
+                    <div id="challenge-day-badge" class="bg-olive-600 text-white px-2.5 py-0.5 rounded-md font-bold text-xs">
+                        اليوم -- من 40
+                    </div>
+                </div>
+
+                <!-- بطاقات أذان الفجر والشروق -->
+                <div class="grid grid-cols-2 gap-3 text-center">
+                    <div class="bg-white p-3 rounded-xl border border-olive-200 shadow-sm">
+                        <div class="text-xs text-olive-500 font-medium mb-1 flex items-center justify-center gap-1">
+                            <svg class="w-4 h-4 text-olive-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                            <span>أذان الفجر (دمشق)</span>
+                        </div>
+                        <div id="fajr-time-display" class="text-xl font-extrabold text-olive-800">--:--</div>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-olive-200 shadow-sm">
+                        <div class="text-xs text-olive-500 font-medium mb-1 flex items-center justify-center gap-1">
+                            <svg class="w-4 h-4 text-gold-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                            <span>طلوع الشمس (الإغلاق)</span>
+                        </div>
+                        <div id="sunrise-time-display" class="text-xl font-extrabold text-gold-600">--:--</div>
+                    </div>
+                </div>
+
+                <!-- مؤشر الحالة الحي -->
+                <div id="status-banner" class="mt-3 p-3 rounded-xl text-center text-sm font-bold bg-gray-100 text-gray-700">
+                    جاري التحقق من توقيت دمشق وحالة البوابة...
+                </div>
+            </div>
+
+            <!-- نموذج تسجيل الطالبة -->
+            <div id="registration-container" class="p-6 hidden">
+                <form id="fajr-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                    <div>
+                        <label for="student-name" class="block text-sm font-bold text-olive-800 mb-1.5">
+                            الاسم الثلاثي للطالبة <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="student-name" required placeholder="مثال: فاطمة محمد الشامي"
+                            class="w-full px-4 py-3 rounded-xl border border-olive-300 focus:outline-none focus:ring-2 focus:ring-olive-500 focus:border-transparent bg-olive-50/30 text-olive-900 placeholder-olive-400">
+                        <p class="text-xs text-olive-500 mt-1">يرجى كتابة الاسم الثلاثي كما هو مسجل في المدرسة لضمان احتساب نقاطك.</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label for="student-grade" class="block text-sm font-bold text-olive-800 mb-1.5">
+                                الصف الدراسي <span class="text-red-500">*</span>
+                            </label>
+                            <select id="student-grade" required
+                                class="w-full px-3 py-3 rounded-xl border border-olive-300 focus:outline-none focus:ring-2 focus:ring-olive-500 bg-olive-50/30 text-olive-900">
+                                <option value="" disabled selected>اختاري الصف</option>
+                                <option value="السابع">الصف السابع</option>
+                                <option value="الثامن">الصف الثامن</option>
+                                <option value="التاسع">الصف التاسع</option>
+                                <option value="العاشر">الصف العاشر</option>
+                                <option value="الحادي عشر">الحادي عشر</option>
+                                <option value="البكالوريا">البكالوريا</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="student-section" class="block text-sm font-bold text-olive-800 mb-1.5">
+                                الشعبة <span class="text-red-500">*</span>
+                            </label>
+                            <select id="student-section" required
+                                class="w-full px-3 py-3 rounded-xl border border-olive-300 focus:outline-none focus:ring-2 focus:ring-olive-500 bg-olive-50/30 text-olive-900">
+                                <option value="" disabled selected>اختاري الشعبة</option>
+                                <option value="الأولى">الأولى</option>
+                                <option value="الثانية">الثانية</option>
+                                <option value="الثالثة">الثالثة</option>
+                                <option value="الرابعة">الرابعة</option>
+                                <option value="الخامسة">الخامسة</option>
+                                <option value="السادسة">السادسة</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="pt-3">
+                        <button type="submit" id="submit-btn"
+                            class="w-full bg-gradient-to-l from-olive-600 to-olive-700 hover:from-olive-700 hover:to-olive-800 text-white font-bold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition transform active:scale-[0.99] border-b-4 border-gold-500 flex items-center justify-center gap-2 text-base sm:text-lg animate-pulse-soft">
+                            <svg class="w-6 h-6 text-gold-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+                            <span>الحمد لله، صليت الفجر اليوم</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- رسالة الإغلاق أو إتمام التسجيل -->
+            <div id="closed-or-done-container" class="p-8 text-center hidden">
+                <div id="state-icon" class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center bg-olive-100 text-olive-600"></div>
+                <h3 id="state-title" class="text-xl font-bold text-olive-900 mb-2"></h3>
+                <p id="state-desc" class="text-sm text-olive-600 leading-relaxed max-w-md mx-auto"></p>
+                
+                <div id="success-receipt" class="hidden mt-6 bg-gold-50 border border-gold-300 rounded-xl p-4 text-right">
+                    <div class="text-xs text-gold-700 font-bold mb-1">بطاقة توثيق الحضور الإيماني:</div>
+                    <div id="receipt-details" class="text-sm text-olive-900 space-y-1"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- حديث نبوي تشجيعي -->
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-4 border border-gold-200 text-center shadow-sm">
+            <p class="font-serif text-base text-olive-800">
+                قال رسول الله ﷺ: <span class="text-gold-700 font-bold">« مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ »</span>
+            </p>
+        </div>
+
+    </main>
+
+    <!-- التذييل -->
+    <footer class="text-center py-4 text-xs text-olive-600 border-t border-olive-200/60 bg-white/50">
+        <p>جميع الحقوق محفوظة © ثانوية الغراء الشرعية للبنات - دمشق</p>
+    </footer>
+
+    <!-- صندوق رسائل التنبيه المخصص -->
+    <div id="toast-box" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden transition-all duration-300 w-11/12 max-w-md">
+        <div id="toast-content" class="p-4 rounded-xl shadow-2xl border flex items-center gap-3 text-sm font-bold"></div>
+    </div>
+
+    <!-- نافذة لوحة تحكم المشرفة -->
+    <div id="admin-modal" class="fixed inset-0 bg-olive-900/70 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-3xl w-full overflow-hidden border border-olive-300 my-8">
+            <div class="bg-olive-800 text-white px-6 py-4 flex justify-between items-center border-b-2 border-gold-400">
+                <h3 class="font-bold text-lg text-gold-200 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    لوحة متابعة المشرفة التربوية
+                </h3>
+                <button onclick="toggleAdminModal()" class="text-olive-200 hover:text-white p-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- شاشة تسجيل دخول المشرفة -->
+            <div id="admin-login-view" class="p-6 text-center max-w-sm mx-auto">
+                <p class="text-sm text-olive-700 mb-4">أدخلي رمز المرور الخاص بالمشرفة لعرض الإحصائيات وضبط الإعدادات:</p>
+                <div class="relative mb-3">
+                    <input type="password" id="admin-password-input" placeholder="رمز المرور (gharra2026)"
+                        onkeypress="if(event.key === 'Enter') verifyAdmin()"
+                        class="w-full px-4 py-2.5 rounded-xl border border-olive-300 text-center focus:outline-none focus:ring-2 focus:ring-olive-600">
+                    <button type="button" onclick="togglePasswordVisibility()" title="إظهار/إخفاء الرمز"
+                        class="absolute left-3 top-1/2 transform -translate-y-1/2 text-olive-500 hover:text-olive-800">
+                        <svg id="eye-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </button>
+                </div>
+                <button onclick="verifyAdmin()" class="w-full bg-olive-700 hover:bg-olive-800 text-white font-bold py-2.5 rounded-xl transition">
+                    دخول المشرفة
+                </button>
+            </div>
+
+            <!-- محتوى لوحة المشرفة بعد الدخول -->
+            <div id="admin-dashboard-view" class="p-6 hidden max-h-[80vh] overflow-y-auto space-y-6">
+
+                <!-- صندوق تشخيص حالة الربط السحابي -->
+                <div id="cloud-diagnostic-box" class="p-3.5 rounded-xl border text-xs flex flex-wrap items-center justify-between gap-2 bg-olive-50 border-olive-200">
+                    <div id="cloud-diagnostic-text" class="font-bold text-olive-800">جاري فحص حالة الربط السحابي...</div>
+                    <button type="button" onclick="testCloudConnection()" class="bg-olive-700 hover:bg-olive-800 text-white font-bold px-3 py-1.5 rounded-lg transition">
+                        فحص الاتصال الآن
+                    </button>
+                </div>
+                
+                <!-- إعدادات النظام وربط Google Sheets -->
+                <div class="bg-olive-50 p-4 rounded-xl border border-olive-200">
+                    <h4 class="font-bold text-olive-800 text-sm mb-3 flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        إعدادات المواقيت والتحدي
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                        <div>
+                            <label class="block font-bold text-olive-700 mb-1">تاريخ بداية التحدي (40 يوماً):</label>
+                            <input type="date" id="cfg-start-date" class="w-full p-2 rounded-lg border border-olive-300 bg-white">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-olive-700 mb-1">تعديل الفجر (بالدقائق +/-):</label>
+                            <input type="number" id="cfg-fajr-offset" value="0" class="w-full p-2 rounded-lg border border-olive-300 bg-white" placeholder="مثال: -2 أو +3">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-olive-700 mb-1">تعديل الشروق (بالدقائق +/-):</label>
+                            <input type="number" id="cfg-sunrise-offset" value="0" class="w-full p-2 rounded-lg border border-olive-300 bg-white" placeholder="مثال: 0 أو +5">
+                        </div>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+                        <label class="flex items-center gap-2 text-xs font-bold text-olive-800 cursor-pointer">
+                            <input type="checkbox" id="cfg-test-mode" class="rounded text-olive-600 focus:ring-olive-500">
+                            <span>تفعيل وضع الاختبار (فتح البوابة الآن للتجربة خارج وقت الفجر)</span>
+                        </label>
+                        <button onclick="saveAdminSettings()" class="bg-gold-500 hover:bg-gold-600 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
+                            حفظ وتطبيق الإعدادات
+                        </button>
+                    </div>
+                </div>
+
+                <!-- بطاقات الإحصائيات العامة -->
+                <div class="grid grid-cols-3 gap-3 text-center">
+                    <div class="bg-white p-4 rounded-xl border border-olive-200 shadow-sm">
+                        <div class="text-xs text-olive-500 font-bold">إجمالي المشاركات</div>
+                        <div id="stat-total-logs" class="text-2xl font-extrabold text-olive-700 mt-1">0</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-olive-200 shadow-sm">
+                        <div class="text-xs text-olive-500 font-bold">عدد الطالبات المشاركات</div>
+                        <div id="stat-unique-students" class="text-2xl font-extrabold text-gold-600 mt-1">0</div>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-olive-200 shadow-sm">
+                        <div class="text-xs text-olive-500 font-bold">مشاركات اليوم</div>
+                        <div id="stat-today-logs" class="text-2xl font-extrabold text-olive-700 mt-1">0</div>
+                    </div>
+                </div>
+
+                <!-- جدول التزام الطالبات -->
+                <div>
+                    <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                        <h4 class="font-bold text-olive-900 text-sm">سجل التزام الطالبات (مرتب حسب الأكثر التزاماً)</h4>
+                        <div class="flex gap-2">
+                            <button onclick="fetchDashboardData()" class="text-xs bg-olive-100 hover:bg-olive-200 text-olive-800 px-3 py-1.5 rounded-lg font-bold transition">
+                                تحديث البيانات ↻
+                            </button>
+                            <button onclick="exportToCSV()" class="text-xs bg-olive-700 hover:bg-olive-800 text-white px-3 py-1.5 rounded-lg font-bold transition">
+                                تصدير Excel (CSV)
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto border border-olive-200 rounded-xl">
+                        <table class="w-full text-right text-xs sm:text-sm">
+                            <thead class="bg-olive-100 text-olive-800 font-bold">
+                                <tr>
+                                    <th class="p-3">#</th>
+                                    <th class="p-3">اسم الطالبة</th>
+                                    <th class="p-3">الصف والشعبة</th>
+                                    <th class="p-3 text-center">أيام الالتزام</th>
+                                    <th class="p-3 text-center">نسبة الالتزام (من 40)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="students-table-body" class="divide-y divide-olive-100 bg-white">
+                                <tr>
+                                    <td colspan="5" class="p-6 text-center text-olive-500">جاري جلب البيانات من Google Sheets...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * ============================================================================
+         * إعدادات الربط الأساسية (يجب وضع رابط Google Apps Script هنا بعد نشره)
+         * ============================================================================
+         */
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwH6ULMrY2lNoKfyje4hd9smZbQKJ54O8LbNLOweQJ9IWez6mr5qG405yu5PgZlwy-1/exec";
+        
+        // رمز مرور المشرفة الافتراضي
+        const ADMIN_PASSCODE = "gharra2026";
+
+        let appConfig = {
+            startDate: localStorage.getItem('gharra_start_date') || new Date().toISOString().split('T')[0],
+            fajrOffset: parseInt(localStorage.getItem('gharra_fajr_offset') || '0'),
+            sunriseOffset: parseInt(localStorage.getItem('gharra_sunrise_offset') || '0'),
+            testMode: localStorage.getItem('gharra_test_mode') === 'true'
+        };
+
+        let prayerTimes = {
+            fajr: null,
+            sunrise: null,
+            fajrStr: "--:--",
+            sunriseStr: "--:--"
+        };
+
+        let currentChallengeDay = 1;
+        let isPortalOpen = false;
+        let dashboardCache = [];
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('cfg-start-date').value = appConfig.startDate;
+            document.getElementById('cfg-fajr-offset').value = appConfig.fajrOffset;
+            document.getElementById('cfg-sunrise-offset').value = appConfig.sunriseOffset;
+            document.getElementById('cfg-test-mode').checked = appConfig.testMode;
+
+            updateDateAndChallengeDay();
+            fetchDamascusPrayerTimes();
+            setInterval(evaluatePortalStatus, 30000);
+        });
+
+        function isCloudConfigured() {
+            const cleaned = (GOOGLE_SCRIPT_URL || "").trim();
+            return cleaned.startsWith("https://script.google.com/macros/s/") && cleaned.includes("/exec");
+        }
+
+        function updateDiagnosticBadge(message, status = "warning") {
+            const box = document.getElementById('cloud-diagnostic-box');
+            const text = document.getElementById('cloud-diagnostic-text');
+            if (!box || !text) return;
+
+            const styles = {
+                success: "bg-green-50 border-green-300 text-green-900",
+                error: "bg-red-50 border-red-300 text-red-900",
+                warning: "bg-amber-50 border-amber-300 text-amber-900"
+            };
+
+            box.className = `p-3.5 rounded-xl border text-xs flex flex-wrap items-center justify-between gap-2 ${styles[status] || styles.warning}`;
+            text.textContent = message;
+        }
+
+        async function testCloudConnection() {
+            if (!isCloudConfigured()) {
+                updateDiagnosticBadge("الربط السحابي غير مضبوط: لم يتم وضع رابط Google Apps Script الصحيح داخل GOOGLE_SCRIPT_URL.", "error");
+                return;
+            }
+
+            updateDiagnosticBadge("جاري اختبار الاتصال بخادم Google Apps Script...", "warning");
+            try {
+                const response = await fetch(`${GOOGLE_SCRIPT_URL.trim()}?action=getStats`, { cache: "no-store" });
+                const result = await response.json();
+                if (result.status === "success") {
+                    updateDiagnosticBadge(`الربط السحابي متصل ويعمل بنجاح (${result.data.length} سجل محفوظ في Google Sheets).`, "success");
+                } else {
+                    updateDiagnosticBadge("تم الوصول للرابط لكن استجابة الخادم غير متوقعة. تأكدي من تحديث النشر في Apps Script.", "warning");
+                }
+            } catch (err) {
+                updateDiagnosticBadge("فشل الاتصال السحابي: تأكدي أن صلاحية النشر (Who has access) هي Anyone وأن الرابط ينتهي بـ /exec.", "error");
+            }
+        }
+
+        function getDamascusNow() {
+            const nowStr = new Date().toLocaleString("en-US", { timeZone: "Asia/Damascus" });
+            return new Date(nowStr);
+        }
+
+        function updateDateAndChallengeDay() {
+            const damascusNow = getDamascusNow();
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('current-date-display').textContent = damascusNow.toLocaleDateString('ar-SY', options);
+
+            const start = new Date(appConfig.startDate + "T00:00:00");
+            const todayZero = new Date(damascusNow.getFullYear(), damascusNow.getMonth(), damascusNow.getDate());
+            const diffTime = todayZero - start;
+            const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24)) + 1;
+
+            currentChallengeDay = diffDays;
+            const badge = document.getElementById('challenge-day-badge');
+            
+            if (currentChallengeDay < 1) {
+                badge.textContent = "يبدأ قريباً";
+            } else if (currentChallengeDay > 40) {
+                badge.textContent = "اكتمل التحدي (40/40)";
+                badge.classList.replace('bg-olive-600', 'bg-gold-600');
+            } else {
+                badge.textContent = `اليوم ${currentChallengeDay} من 40`;
+            }
+        }
+
+        async function fetchDamascusPrayerTimes() {
+            try {
+                const damascusNow = getDamascusNow();
+                const dd = String(damascusNow.getDate()).padStart(2, '0');
+                const mm = String(damascusNow.getMonth() + 1).padStart(2, '0');
+                const yyyy = damascusNow.getFullYear();
+
+                const url = `https://api.aladhan.com/v1/timingsByCity/${dd}-${mm}-${yyyy}?city=Damascus&country=Syria&method=3`;
+                const response = await fetch(url);
+                const data = await response.json();
+
+                if (data.code === 200) {
+                    const timings = data.data.timings;
+                    prayerTimes.fajr = parseTimeWithOffset(timings.Fajr, appConfig.fajrOffset, damascusNow);
+                    prayerTimes.sunrise = parseTimeWithOffset(timings.Sunrise, appConfig.sunriseOffset, damascusNow);
+
+                    prayerTimes.fajrStr = formatTime12H(prayerTimes.fajr);
+                    prayerTimes.sunriseStr = formatTime12H(prayerTimes.sunrise);
+
+                    document.getElementById('fajr-time-display').textContent = prayerTimes.fajrStr;
+                    document.getElementById('sunrise-time-display').textContent = prayerTimes.sunriseStr;
+
+                    evaluatePortalStatus();
+                } else {
+                    throw new Error("فشل جلب المواقيت");
+                }
+            } catch (error) {
+                console.error("خطأ في جلب المواقيت:", error);
+                showToast("تعذر الاتصال بخادم المواقيت، يرجى التحقق من الإنترنت.", "error");
+            }
+        }
+
+        function parseTimeWithOffset(timeStr, offsetMinutes, baseDate) {
+            const [hours, minutes] = timeStr.split(':').map(Number);
+            const dateObj = new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate(), hours, minutes, 0);
+            dateObj.setMinutes(dateObj.getMinutes() + offsetMinutes);
+            return dateObj;
+        }
+
+        function formatTime12H(dateObj) {
+            return dateObj.toLocaleTimeString('ar-SY', { hour: '2-digit', minute: '2-digit', hour12: true });
+        }
+
+        function evaluatePortalStatus() {
+            if (!prayerTimes.fajr || !prayerTimes.sunrise) return;
+
+            const now = getDamascusNow();
+            const todayKey = now.toISOString().split('T')[0];
+            const alreadyRegisteredData = localStorage.getItem(`gharra_registered_${todayKey}`);
+
+            const banner = document.getElementById('status-banner');
+            const regContainer = document.getElementById('registration-container');
+            const closedContainer = document.getElementById('closed-or-done-container');
+            const stateIcon = document.getElementById('state-icon');
+            const stateTitle = document.getElementById('state-title');
+            const stateDesc = document.getElementById('state-desc');
+            const receiptBox = document.getElementById('success-receipt');
+
+            if (currentChallengeDay > 40 && !appConfig.testMode) {
+                isPortalOpen = false;
+                banner.className = "mt-3 p-3 rounded-xl text-center text-sm font-bold bg-gold-100 text-gold-800 border border-gold-300";
+                banner.textContent = "اكتملت أيام المبادرة الأربعون بنجاح!";
+                
+                regContainer.classList.add('hidden');
+                closedContainer.classList.remove('hidden');
+                stateIcon.innerHTML = `<svg class="w-8 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>`;
+                stateTitle.textContent = "هنيئاً لأهل الفجر تمام الأربعين!";
+                stateDesc.textContent = "لقد أتممنا بفضل الله 40 يوماً في رحاب صلاة الفجر. نسأل الله أن يجعلها عادة دائمة في حياتكن، وترقبن التكريم في المدرسة.";
+                return;
+            }
+
+            if (alreadyRegisteredData && !appConfig.testMode) {
+                const parsed = JSON.parse(alreadyRegisteredData);
+                isPortalOpen = false;
+                banner.className = "mt-3 p-3 rounded-xl text-center text-sm font-bold bg-olive-100 text-olive-800 border border-olive-300";
+                banner.textContent = "تم تسجيل حضوركِ لصلاة الفجر اليوم بنجاح ✓";
+
+                regContainer.classList.add('hidden');
+                closedContainer.classList.remove('hidden');
+                receiptBox.classList.remove('hidden');
+                
+                stateIcon.innerHTML = `<svg class="w-8 h-8 text-olive-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+                stateTitle.textContent = "تقبل الله طاعتكِ يا ابنة الغراء!";
+                stateDesc.textContent = "تم حفظ تسجيلكِ في سجل المبادرة بنجاح. بارك الله في يومكِ ووفقكِ في دراستكِ.";
+                document.getElementById('receipt-details').innerHTML = `
+                    <div><strong>الاسم:</strong> ${parsed.name}</div>
+                    <div><strong>الصف والشعبة:</strong> ${parsed.grade} - ${parsed.section}</div>
+                    <div><strong>وقت التسجيل:</strong> ${parsed.time}</div>
+                `;
+                return;
+            }
+
+            const isWithinTime = (now >= prayerTimes.fajr && now < prayerTimes.sunrise) || appConfig.testMode;
+
+            if (isWithinTime) {
+                isPortalOpen = true;
+                banner.className = "mt-3 p-3 rounded-xl text-center text-sm font-bold bg-green-100 text-green-800 border border-green-300";
+                banner.textContent = appConfig.testMode 
+                    ? "وضع الاختبار مُفعّل: البوابة مفتوحة للتجربة" 
+                    : `البوابة مفتوحة الآن! تغلق عند الشروق (${prayerTimes.sunriseStr})`;
+
+                regContainer.classList.remove('hidden');
+                closedContainer.classList.add('hidden');
+            } else {
+                isPortalOpen = false;
+                regContainer.classList.add('hidden');
+                closedContainer.classList.remove('hidden');
+                receiptBox.classList.add('hidden');
+
+                if (now < prayerTimes.fajr) {
+                    banner.className = "mt-3 p-3 rounded-xl text-center text-sm font-bold bg-amber-50 text-amber-800 border border-amber-200";
+                    banner.textContent = `لم يحن وقت الفجر بعد — تفتح البوابة الساعة ${prayerTimes.fajrStr}`;
+                    stateIcon.innerHTML = `<svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+                    stateTitle.textContent = "ننتظر أذان الفجر...";
+                    stateDesc.textContent = `تُفتح بوابة تسجيل الحضور تلقائياً فور رفع أذان الفجر في دمشق الساعة (${prayerTimes.fajrStr}) وتستمر حتى طلوع الشمس.`;
+                } else {
+                    banner.className = "mt-3 p-3 rounded-xl text-center text-sm font-bold bg-red-50 text-red-800 border border-red-200";
+                    banner.textContent = `أُغلقت البوابة لطلوع الشمس (${prayerTimes.sunriseStr})`;
+                    stateIcon.innerHTML = `<svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>`;
+                    stateTitle.textContent = "انتهى وقت التسجيل لهذا اليوم";
+                    stateDesc.textContent = "لقد أشرقت الشمس وأُغلقت بوابة اليوم. لا تحزني، جددي النية واضبطي المنبه لنلتقي غداً مع أذان الفجر بإذن الله!";
+                }
+            }
+        }
+
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            if (!isPortalOpen) {
+                showToast("عذراً، البوابة مغلقة حالياً.", "error");
+                return;
+            }
+
+            const nameInput = document.getElementById('student-name').value.trim();
+            const gradeInput = document.getElementById('student-grade').value;
+            const sectionInput = document.getElementById('student-section').value;
+
+            if (nameInput.split(/\s+/).length < 3) {
+                showToast("يرجى كتابة الاسم الثلاثي كاملاً (الاسم، اسم الأب، الكنية).", "error");
+                return;
+            }
+
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span>جاري توثيق صلاتكِ...</span>`;
+
+            const now = getDamascusNow();
+            const todayKey = now.toISOString().split('T')[0];
+            const timeFormatted = formatTime12H(now);
+
+            const payload = {
+                action: "register",
+                date: todayKey,
+                challengeDay: currentChallengeDay,
+                timestamp: timeFormatted,
+                name: normalizeArabicName(nameInput),
+                grade: gradeInput,
+                section: sectionInput
+            };
+
+            try {
+                if (!isCloudConfigured()) {
+                    saveLocalFallback(payload);
+                    completeRegistrationUI(payload, todayKey);
+                    showToast("تم الحفظ محلياً (يرجى ربط رابط Google Apps Script للحفظ السحابي).", "warning");
+                    return;
+                }
+
+                // إرسال الطلب بصيغة text/plain لتفادي حظر CORS في المتصفحات مع Google Apps Script
+                const response = await fetch(GOOGLE_SCRIPT_URL.trim(), {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "text/plain;charset=utf-8"
+                    },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+
+                if (result.status === "success") {
+                    completeRegistrationUI(payload, todayKey);
+                    showToast("ما شاء الله! تم تسجيلكِ ضمن أهل الفجر اليوم.", "success");
+                } else if (result.status === "duplicate") {
+                    showToast("لقد تم تسجيل اسمكِ مسبقاً لهذا اليوم!", "warning");
+                    completeRegistrationUI(payload, todayKey);
+                } else {
+                    throw new Error(result.message || "حدث خطأ غير متوقع");
+                }
+
+            } catch (error) {
+                console.error("خطأ في الإرسال:", error);
+                showToast("حدث خطأ أثناء الاتصال بقاعدة البيانات. تأكدي أن صلاحية النشر في جوجل هي (أي شخص).", "error");
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span>الحمد لله، صليت الفجر اليوم</span>`;
+            }
+        }
+
+        function normalizeArabicName(name) {
+            return name
+                .replace(/[أإآ]/g, 'ا')
+                .replace(/ة/g, 'ه')
+                .replace(/ى/g, 'ي')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function completeRegistrationUI(payload, todayKey) {
+            if (!appConfig.testMode) {
+                localStorage.setItem(`gharra_registered_${todayKey}`, JSON.stringify({
+                    name: payload.name,
+                    grade: payload.grade,
+                    section: payload.section,
+                    time: payload.timestamp
+                }));
+            }
+            evaluatePortalStatus();
+        }
+
+        function saveLocalFallback(payload) {
+            let logs = JSON.parse(localStorage.getItem('gharra_demo_logs') || '[]');
+            logs.push(payload);
+            localStorage.setItem('gharra_demo_logs', JSON.stringify(logs));
+        }
+
+        /**
+         * ============================================================================
+         * وظائف لوحة تحكم المشرفة
+         * ============================================================================
+         */
+        function toggleAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.toggle('hidden');
+        }
+
+        function togglePasswordVisibility() {
+            const input = document.getElementById('admin-password-input');
+            input.type = input.type === 'password' ? 'text' : 'password';
+        }
+
+        function verifyAdmin() {
+            const pass = document.getElementById('admin-password-input').value.trim();
+            if (pass === ADMIN_PASSCODE) {
+                document.getElementById('admin-login-view').classList.add('hidden');
+                document.getElementById('admin-dashboard-view').classList.remove('hidden');
+                testCloudConnection();
+                fetchDashboardData();
+            } else {
+                showToast("رمز المرور غير صحيح! تأكدي من كتابته بالإنجليزية (gharra2026)", "error");
+            }
+        }
+
+        function saveAdminSettings() {
+            appConfig.startDate = document.getElementById('cfg-start-date').value;
+            appConfig.fajrOffset = parseInt(document.getElementById('cfg-fajr-offset').value || '0');
+            appConfig.sunriseOffset = parseInt(document.getElementById('cfg-sunrise-offset').value || '0');
+            appConfig.testMode = document.getElementById('cfg-test-mode').checked;
+
+            localStorage.setItem('gharra_start_date', appConfig.startDate);
+            localStorage.setItem('gharra_fajr_offset', appConfig.fajrOffset);
+            localStorage.setItem('gharra_sunrise_offset', appConfig.sunriseOffset);
+            localStorage.setItem('gharra_test_mode', appConfig.testMode);
+
+            updateDateAndChallengeDay();
+            fetchDamascusPrayerTimes();
+            showToast("تم حفظ الإعدادات وتحديث المواقيت بنجاح.", "success");
+        }
+
+        async function fetchDashboardData() {
+            const tbody = document.getElementById('students-table-body');
+            tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-olive-500">جاري تحميل السجلات...</td></tr>`;
+
+            try {
+                let rawLogs = [];
+
+                if (!isCloudConfigured()) {
+                    rawLogs = JSON.parse(localStorage.getItem('gharra_demo_logs') || '[]');
+                } else {
+                    const response = await fetch(`${GOOGLE_SCRIPT_URL.trim()}?action=getStats`, { cache: "no-store" });
+                    const result = await response.json();
+                    if (result.status === "success") {
+                        rawLogs = result.data;
+                    }
+                }
+
+                processAndRenderStats(rawLogs);
+            } catch (error) {
+                console.error(error);
+                tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-red-500">تعذر جلب البيانات من السحابة. تأكدي من صحة رابط Google Apps Script وصلاحية (أي شخص).</td></tr>`;
+            }
+        }
+
+        function processAndRenderStats(logs) {
+            const todayKey = getDamascusNow().toISOString().split('T')[0];
+            let todayCount = 0;
+            const studentMap = {};
+
+            logs.forEach(log => {
+                if (log.date === todayKey) todayCount++;
+                
+                const key = `${log.name}_${log.grade}_${log.section}`;
+                if (!studentMap[key]) {
+                    studentMap[key] = {
+                        name: log.name,
+                        grade: log.grade,
+                        section: log.section,
+                        days: new Set()
+                    };
+                }
+                studentMap[key].days.add(log.date);
+            });
+
+            const studentsArray = Object.values(studentMap).map(st => ({
+                name: st.name,
+                grade: st.grade,
+                section: st.section,
+                daysCount: st.days.size,
+                percentage: Math.min(100, Math.round((st.days.size / 40) * 100))
+            }));
+
+            studentsArray.sort((a, b) => b.daysCount - a.daysCount);
+            dashboardCache = studentsArray;
+
+            document.getElementById('stat-total-logs').textContent = logs.length;
+            document.getElementById('stat-unique-students').textContent = studentsArray.length;
+            document.getElementById('stat-today-logs').textContent = todayCount;
+
+            const tbody = document.getElementById('students-table-body');
+            if (studentsArray.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-olive-500">لا توجد تسجيلات حتى الآن.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = studentsArray.map((st, idx) => `
+                <tr class="hover:bg-olive-50/70 transition">
+                    <td class="p-3 font-bold text-olive-600">${idx + 1}</td>
+                    <td class="p-3 font-bold text-olive-900">${st.name}</td>
+                    <td class="p-3 text-olive-700">${st.grade} - ${st.section}</td>
+                    <td class="p-3 text-center font-extrabold text-olive-800">${st.daysCount} يوم</td>
+                    <td class="p-3 text-center">
+                        <div class="flex items-center justify-center gap-2">
+                            <span class="font-bold text-xs text-gold-700">${st.percentage}%</span>
+                            <div class="w-16 bg-olive-100 rounded-full h-2 overflow-hidden">
+                                <div class="bg-gold-500 h-2 rounded-full" style="width: ${st.percentage}%"></div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function exportToCSV() {
+            if (dashboardCache.length === 0) {
+                showToast("لا توجد بيانات لتصديرها.", "warning");
+                return;
+            }
+            let csvContent = "\uFEFF";
+            csvContent += "الترتيب,اسم الطالبة,الصف,الشعبة,عدد أيام الالتزام,نسبة الالتزام من 40\n";
+            
+            dashboardCache.forEach((st, idx) => {
+                csvContent += `${idx + 1},"${st.name}","${st.grade}","${st.section}",${st.daysCount},${st.percentage}%\n`;
+            });
+
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement("a");
+            link.href = URL.createObjectURL(blob);
+            link.download = `تقرير_أهل_الفجر_${getDamascusNow().toISOString().split('T')[0]}.csv`;
+            link.click();
+        }
+
+        function showToast(message, type = "info") {
+            const box = document.getElementById('toast-box');
+            const content = document.getElementById('toast-content');
+            
+            const styles = {
+                success: "bg-olive-800 text-white border-gold-400",
+                error: "bg-red-700 text-white border-red-400",
+                warning: "bg-amber-600 text-white border-amber-300",
+                info: "bg-olive-700 text-white border-olive-400"
+            };
+
+            content.className = `p-4 rounded-xl shadow-2xl border flex items-center gap-3 text-sm font-bold ${styles[type]}`;
+            content.textContent = message;
+            
+            box.classList.remove('hidden');
+            setTimeout(() => {
+                box.classList.add('hidden');
+            }, 4500);
+        }
+    </script>
+</body>
+</html>
